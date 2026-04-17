@@ -1,70 +1,195 @@
-# Getting Started with Create React App
+# Windows 11 Clone OS
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern **Windows 11 inspired browser-based operating system clone** built with **React**, **Tailwind CSS**, and **LocalStorage**. This project recreates the desktop experience of Windows inside the browser with interactive apps, draggable windows, taskbar, start menu, and persistent user settings.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Preview
 
-### `npm start`
+A mini desktop operating system experience directly in your browser.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Features Included
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* Windows style boot screen
+* Lock screen / login screen
+* Desktop environment
+* Centered taskbar
+* Start menu
+* Search panel
+* Notification panel
+* Draggable windows
+* Minimize / maximize / close windows
+* Multiple running apps
+* File Explorer
+* Notepad
+* Calculator
+* Settings
+* Browser app
+* Music player
+* Gallery
+* Terminal
+* Dark / Light mode
+* Wallpaper changer
+* LocalStorage save system
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Tech Stack
 
-### `npm run build`
+* React
+* Tailwind CSS
+* JavaScript
+* LocalStorage
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Folder Structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+src/
+├── components/
+├── apps/
+├── hooks/
+├── utils/
+├── data/
+├── App.jsx
+└── main.jsx
+```
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Installation
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Clone Project
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+git clone https://github.com/yourusername/windows-clone-os.git
+cd windows-clone-os
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Install Dependencies
 
-## Learn More
+```bash
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Start Development Server
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm start
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Build for Production
 
-### Analyzing the Bundle Size
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## Apps Included
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### File Explorer
 
-### Advanced Configuration
+Browse folders and files in a simulated file system.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Notepad
 
-### Deployment
+Write notes with auto-save using LocalStorage.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Calculator
 
-### `npm run build` fails to minify
+Fully functional calculator.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Settings
+
+Customize theme, wallpaper, accent colors, and system preferences.
+
+### Browser
+
+Open websites using iframe where supported.
+
+### Gallery
+
+View images.
+
+### Music Player
+
+Play audio files.
+
+### Terminal
+
+Fake command prompt with commands:
+
+```bash
+help
+date
+clear
+whoami
+dir
+```
+
+---
+
+## LocalStorage Features
+
+Saved automatically:
+
+* Theme mode
+* Wallpaper
+* Notes content
+* Username
+* Last opened apps
+* Window positions
+* Preferences
+
+---
+
+## UI Features
+
+* Windows 11 inspired design
+* Glassmorphism effects
+* Smooth animations
+* Responsive layout
+* Hover effects
+* Realistic desktop experience
+
+---
+
+## Future Updates
+
+* Multi-user profiles
+* App store
+* Cloud sync
+* Games folder
+* File upload system
+* Voice assistant
+* Widgets panel
+
+---
+
+## Screenshots
+
+Add screenshots here after project completion.
+
+---
+
+## Author
+
+Created by DN
+
+---
+
+## License
+
+This project is for educational and portfolio purposes only.
+
+Windows and Windows 11 are trademarks of Microsoft. This project is an unofficial UI clone and not affiliated with Microsoft.
+
+---
+
+## Support
+
+If you like this project, star the repository and share it.
